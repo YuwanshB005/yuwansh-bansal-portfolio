@@ -93,7 +93,7 @@ h2.t em.s{font-size:1.12em;color:var(--violet)}
 .sticker{position:absolute;z-index:3;padding:8px 14px;border:2.5px solid var(--ink);border-radius:12px;font-weight:700;font-size:14px;box-shadow:var(--sh-sm);background:var(--white);color:var(--ink);white-space:nowrap}
 
 /* P1 hello */
-.hello-r{position:relative;display:grid;place-items:center;min-height:420px}
+.hello-r{position:relative;display:grid;place-items:center;min-height:560px}
 .driver{width:min(360px,90%);rotate:3deg;overflow:hidden}
 .driver .band{background:var(--lime);border-bottom:3px solid var(--ink);padding:10px 16px;font-family:var(--mono);font-size:13px;display:flex;justify-content:space-between}
 .driver .who{display:flex;gap:14px;align-items:center;padding:18px 18px 8px}
@@ -105,10 +105,10 @@ h2.t em.s{font-size:1.12em;color:var(--violet)}
 .driver dt{color:var(--muted)}
 .driver dd{margin:0;font-weight:600}
 .driver .hop{margin:0 18px 18px;width:calc(100% - 36px);justify-content:center}
-.s1{top:30px;left:4%;background:var(--pink);rotate:-8deg}
-.s2{top:60px;right:2%;background:var(--white);rotate:6deg}
-.s3{bottom:40px;left:8%;background:var(--violet);color:var(--white);rotate:5deg}
-.s4{bottom:20px;right:10%;background:var(--hot);rotate:-5deg}
+.s1{top:22px;left:0;background:var(--pink);rotate:-6deg}
+.s2{top:30px;right:0;background:var(--white);rotate:5deg}
+.s3{bottom:24px;left:6%;background:var(--violet);color:var(--white);rotate:5deg}
+.s4{bottom:16px;right:2%;background:var(--hot);rotate:-4deg}
 @media (max-width:899px){.hello-r{min-height:auto;padding:70px 0 60px}.s1{top:0;left:0}.s2{top:12px;right:0}.s3{bottom:0;left:0}.s4{bottom:10px;right:0}}
 
 /* P2 engineer */
@@ -205,7 +205,7 @@ html.h-mode .proj-grid{align-items:center}
 
 /* P6 route (timeline) */
 .route-wrap{width:100%;max-width:1320px;margin:0 auto}
-.timeline{position:relative;display:grid;grid-template-columns:repeat(6,1fr);margin-top:52px}
+.timeline{position:relative;display:grid;grid-template-columns:repeat(7,1fr);margin-top:52px}
 .timeline::before{content:"";position:absolute;left:0;right:0;top:44px;height:3px;border-radius:3px;background:var(--ink);transform-origin:0 50%;transform:scaleX(var(--draw,1))}
 .tl-item{position:relative;padding-right:14px}
 .tl-item .when{font-family:var(--mono);font-size:12.5px;height:28px;color:var(--muted)}
@@ -383,7 +383,7 @@ h2.t{letter-spacing:-.04em}
           <p class="eyebrow">Stop 4 · project one</p>
           <h2 class="t" data-split>The <em class="s">builder</em>.</h2>
           <div class="card proj" data-in>
-            <span class="lbl">2026 · Go + Next.js</span>
+            <span class="lbl">Dec 2025 · Go + Next.js</span>
             <h3>StoreHUBX</h3>
             <p>Publish UI components straight from GitHub and get a live, interactive preview of every version. Push a commit and the next version builds on its own.</p>
             <ul class="hl">
@@ -402,13 +402,13 @@ h2.t{letter-spacing:-.04em}
       </div>
     </section>
 
-    <section class="panel" id="p4b" style="--pbg:#E2E8E4" data-name="Still building" data-say="Describe it once. AI files it." data-dest="Jansunwai">
+    <section class="panel" id="p4b" style="--pbg:#E2E8E4" data-name="The maker" data-say="Describe it once. AI files it." data-dest="Jansunwai">
       <div class="grid2 proj-grid">
         <div>
           <p class="eyebrow">Stop 5 · project two</p>
-          <h2 class="t" data-split>Still <em class="s">building</em>.</h2>
+          <h2 class="t" data-split>The <em class="s">maker</em>.</h2>
           <div class="card proj" data-in>
-            <span class="lbl">2026 · AI + MERN</span>
+            <span class="lbl">Mar 2026 · AI + MERN</span>
             <h3>Jansunwai <span class="hi">जनसुनवाई</span></h3>
             <p>A grievance portal where citizens describe a problem once and AI files it with the right government department. Officers resolve cases with answers grounded in the official rules.</p>
             <ul class="hl">
@@ -455,8 +455,9 @@ h2.t{letter-spacing:-.04em}
         <h2 class="t" data-split>The <em class="s">route</em>.</h2>
         <div class="timeline" id="timeline">
           <div class="tl-item"><div class="when">Aug 2023</div><div class="dot"></div><h4>Started at IIIT Lucknow</h4><p>B.Tech, Computer Science</p></div>
-          <div class="tl-item"><div class="when">Dec 2024</div><div class="dot"></div><h4>Built StoreHUB</h4><p>Next.js and Go</p></div>
           <div class="tl-item"><div class="when">Mar 2025</div><div class="dot"></div><h4>Won Code N Complete</h4><p>Techkriti, IIT Kanpur</p></div>
+          <div class="tl-item"><div class="when">Dec 2025</div><div class="dot"></div><h4>Built StoreHUBX</h4><p>Go and Next.js</p></div>
+          <div class="tl-item"><div class="when">Mar 2026</div><div class="dot"></div><h4>Built Jansunwai</h4><p>AI grievance routing</p></div>
           <div class="tl-item"><div class="when">May 2026</div><div class="dot"></div><h4>Joined Uber</h4><p>SWE intern</p></div>
           <div class="tl-item"><div class="when">Summer 2026</div><div class="dot"></div><h4>Fleet Hub goes live</h4><p>supplier.uber.com now redirects to fleethub.uber.com</p></div>
           <div class="tl-item next"><div class="when">Jun 2027</div><div class="dot"></div><h4>Graduating</h4><p>Next stop: your team?</p></div>

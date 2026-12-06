@@ -8,7 +8,7 @@ My personal site, built as a short car ride. Scroll (or use ← →) and the car
 2. **The engineer**: my Uber internship and the Supplier Portal → Fleet Hub migration
 3. **The competitor**: Codeforces, CodeChef, hackathons
 4. **The builder**: [StoreHUBX](https://github.com/YuwanshB005/StoreHUBX), with a demo video
-5. **Still building**: [Jansunwai](https://github.com/YuwanshB005/jansunwAI), with a demo video
+5. **The maker**: [Jansunwai](https://github.com/YuwanshB005/jansunwAI), with a demo video
 6. **The student**: IIIT Lucknow, B.Tech CSE
 7. **The route**: timeline, 2023 → 2027
 8. **Let's talk**: contact
