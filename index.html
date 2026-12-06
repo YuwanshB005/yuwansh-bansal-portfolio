@@ -112,7 +112,7 @@ h2.t em.s{font-size:1.12em;color:var(--violet)}
 @media (max-width:899px){.hello-r{min-height:auto;padding:70px 0 60px}.s1{top:0;left:0}.s2{top:12px;right:0}.s3{bottom:0;left:0}.s4{bottom:10px;right:0}}
 
 /* P2 engineer */
-.mig{padding:clamp(20px,2.4vw,30px);rotate:-1deg}
+.mig{padding:clamp(20px,2.4vw,30px);rotate:-1deg;margin-top:26px}
 .mig .lbl{display:inline-block;font-family:var(--mono);font-size:12px;padding:3px 10px;border-radius:999px;border:2px solid var(--ink);background:var(--lime)}
 .mig h3{font-family:var(--display);font-size:clamp(20px,2vw,28px);line-height:1.15;margin:12px 0 8px}
 .mig p{margin:0 0 10px;font-size:15.5px;color:#3A3D44}
@@ -166,10 +166,24 @@ h2.t em.s{font-size:1.12em;color:var(--violet)}
 .store p{margin:0;font-size:15.5px;color:#3A3D44}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .tags span{font-size:13px;font-weight:600;padding:4px 10px;border:2px solid var(--ink);border-radius:999px}
-.cloud{position:relative;min-height:360px}
-.skill{position:absolute;padding:9px 16px;border:2.5px solid var(--ink);border-radius:999px;font-weight:700;font-size:14.5px;box-shadow:var(--sh-sm);white-space:nowrap;cursor:grab;user-select:none;-webkit-user-select:none;color:var(--ink)}
-.skill.g1{background:var(--lime)}.skill.g2{background:var(--pink)}.skill.g3{background:var(--white)}.skill.g4{background:var(--hot)}
-@media (max-width:899px){.cloud{min-height:0;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.skill{position:static}}
+@media (min-width:900px){.proj-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
+.proj{padding:clamp(18px,2vw,26px);margin-top:22px}
+.proj .lbl{display:inline-block;font-family:var(--mono);font-size:12px;padding:3px 10px;border-radius:999px;border:2px solid var(--ink);background:var(--lime)}
+.proj h3{font-family:var(--display);font-size:clamp(24px,2.3vw,32px);line-height:1.1;margin:10px 0 6px}
+.proj h3 .hi{font-family:var(--body);font-weight:600;font-size:.6em;color:var(--muted);margin-left:6px}
+.proj p{margin:0;font-size:15px;color:#3A3D44}
+.hl{margin:12px 0 0;padding-left:18px;font-size:14px;line-height:1.4;color:#3A3D44}
+.hl li{margin:4px 0}
+.hl li::marker{color:var(--hot)}
+.plinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.reel{margin:0;border:3px solid var(--ink);border-radius:16px;overflow:hidden;background:var(--white);box-shadow:6px 6px 0 var(--ink)}
+.reel-bar{display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:2.5px solid var(--ink);background:var(--white);color:var(--ink);font-family:var(--mono);font-size:12px}
+.reel-bar .dots3{display:flex;gap:4px}
+.reel-bar .dots3 i{width:8px;height:8px;border-radius:50%;background:var(--ink);opacity:.25}
+.reel video{display:block;width:100%;aspect-ratio:16/9;background:#F2EFE9;object-fit:cover}
+.dark .reel{box-shadow:6px 6px 0 rgba(0,0,0,.45)}
+html.h-mode .proj-grid{align-items:center}
+@media (max-height:820px){html.h-mode .hl{display:none}}
 
 /* P5 student */
 .uni{padding:clamp(20px,2.4vw,30px);rotate:-1deg}
@@ -191,7 +205,7 @@ h2.t em.s{font-size:1.12em;color:var(--violet)}
 
 /* P6 route (timeline) */
 .route-wrap{width:100%;max-width:1320px;margin:0 auto}
-.timeline{position:relative;display:grid;grid-template-columns:repeat(7,1fr);margin-top:52px}
+.timeline{position:relative;display:grid;grid-template-columns:repeat(6,1fr);margin-top:52px}
 .timeline::before{content:"";position:absolute;left:0;right:0;top:44px;height:3px;border-radius:3px;background:var(--ink);transform-origin:0 50%;transform:scaleX(var(--draw,1))}
 .tl-item{position:relative;padding-right:14px}
 .tl-item .when{font-family:var(--mono);font-size:12.5px;height:28px;color:var(--muted)}
@@ -272,7 +286,7 @@ h2.t{letter-spacing:-.04em}
 
 <header class="bar" id="bar">
   <a class="logo" href="#p1" aria-label="Back to the first stop" data-stop="0">YB</a>
-  <span class="stop-lbl" id="stopLbl" aria-live="polite"><b>Stop 1 of 7 ·</b> Hello</span>
+  <span class="stop-lbl" id="stopLbl" aria-live="polite"><b>Stop 1 of 8 ·</b> Hello</span>
   <nav class="stops-nav" id="stopsNav" aria-label="Stops"></nav>
   <button class="btn small lime tl mag" data-open="tldr">Quick summary</button>
 </header>
@@ -286,7 +300,7 @@ h2.t{letter-spacing:-.04em}
         <div>
           <p class="eyebrow">Software engineer · IIIT Lucknow, class of 2027</p>
           <h2 class="t" data-split>Hi, I'm <em class="s">Yuwansh</em>.</h2>
-          <p class="sub" data-in>I like the parts of software most people skip: the request path, the rollout plan, the error nobody logged. This summer at Uber I led a domain migration that is now live for every supplier. The rest of the story is a short drive away.</p>
+          <p class="sub" data-in>I build software end to end, from the interface people click to the systems behind it. This summer at Uber I led the migration of Supplier Portal to Fleet Hub, now live for every supplier. Take the ride to see the rest of my work.</p>
           <div class="ctas" data-in><button class="btn lime mag" data-go="1">Hop in</button><button class="btn mag" data-open="tldr">Quick summary</button></div>
         </div>
         <div class="hello-r">
@@ -304,7 +318,7 @@ h2.t{letter-spacing:-.04em}
             <button class="btn ink hop" data-go="1">Start the ride</button>
           </div>
           <span class="sticker s3" data-pop>CGPA 8.9</span>
-          <span class="sticker s4" data-pop>CodeChef 4★</span>
+          <span class="sticker s4" data-pop>Full-stack engineer</span>
         </div>
       </div>
     </section>
@@ -359,30 +373,64 @@ h2.t{letter-spacing:-.04em}
           <div class="card win" data-cursor="drag"><b>1200+</b><span>problems solved</span></div>
           <div class="card win" data-cursor="drag"><b>500+</b><span>on LeetCode</span></div>
         </div>
-        <p class="drag-hint" id="dragHint">These are stickers. Peel one off and move it.</p>
+        <p class="drag-hint" id="dragHint">Tip: you can drag these cards around.</p>
       </div>
     </section>
 
-    <section class="panel dark" id="p4" style="--pbg:#1F3A5F" data-name="The builder" data-say="Built this one in Go." data-dest="StoreHUB">
-      <div class="grid2">
+    <section class="panel dark" id="p4" style="--pbg:#1F3A5F" data-name="The builder" data-say="Push to GitHub, get a preview." data-dest="StoreHUBX">
+      <div class="grid2 proj-grid">
         <div>
-          <p class="eyebrow">Stop 4 · side projects and stack</p>
+          <p class="eyebrow">Stop 4 · project one</p>
           <h2 class="t" data-split>The <em class="s">builder</em>.</h2>
-          <div class="card store" data-in data-tilt style="margin-top:24px">
-            <span class="lbl" style="font-family:var(--mono);font-size:12px">Dec 2024</span>
-            <h3>StoreHUB</h3>
-            <p>A platform to create, share, discover and drop in reusable frontend components, instead of passing them around as gists and screenshots. Go and Fiber on the backend, built for concurrent requests.</p>
-            <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Go</span><span>Fiber</span><span>MongoDB</span><span>GitHub Actions</span></div>
+          <div class="card proj" data-in>
+            <span class="lbl">2026 · Go + Next.js</span>
+            <h3>StoreHUBX</h3>
+            <p>Publish UI components straight from GitHub and get a live, interactive preview of every version. Push a commit and the next version builds on its own.</p>
+            <ul class="hl">
+              <li>Every build runs in a throwaway Docker sandbox with no access to server secrets</li>
+              <li>Redis Streams job queue with leases and fencing tokens, so a crashed worker never overwrites newer work</li>
+              <li>50 concurrent pushes produce 50 versions and zero errors</li>
+            </ul>
+            <div class="tags"><span>Go</span><span>Fiber</span><span>Next.js</span><span>Redis</span><span>MongoDB</span><span>Docker</span><span>S3</span></div>
+            <div class="plinks"><a class="btn small ink" href="https://github.com/YuwanshB005/StoreHUBX" target="_blank" rel="noopener">View on GitHub</a></div>
           </div>
         </div>
-        <div class="cloud" id="cloud" aria-label="Skills"></div>
+        <figure class="reel" data-in>
+          <div class="reel-bar"><span class="dots3"><i></i><i></i><i></i></span><span>StoreHUBX · demo</span></div>
+          <video src="media/storehubx.mp4" poster="media/storehubx.jpg" muted loop playsinline preload="metadata" controls aria-label="StoreHUBX demo video"></video>
+        </figure>
+      </div>
+    </section>
+
+    <section class="panel" id="p4b" style="--pbg:#E2E8E4" data-name="Still building" data-say="Describe it once. AI files it." data-dest="Jansunwai">
+      <div class="grid2 proj-grid">
+        <div>
+          <p class="eyebrow">Stop 5 · project two</p>
+          <h2 class="t" data-split>Still <em class="s">building</em>.</h2>
+          <div class="card proj" data-in>
+            <span class="lbl">2026 · AI + MERN</span>
+            <h3>Jansunwai <span class="hi">जनसुनवाई</span></h3>
+            <p>A grievance portal where citizens describe a problem once and AI files it with the right government department. Officers resolve cases with answers grounded in the official rules.</p>
+            <ul class="hl">
+              <li>Gemini routes each grievance from text, photos, PDFs or Hindi voice notes</li>
+              <li>Answers cite the official rulebooks: RAG over 517 passages, linked to the exact page</li>
+              <li>40 of 40 test complaints routed correctly, backed by 112 automated tests</li>
+            </ul>
+            <div class="tags"><span>React</span><span>Express</span><span>MongoDB Atlas</span><span>Gemini</span><span>Vector Search</span></div>
+            <div class="plinks"><a class="btn small lime" href="https://jansunwai-citizen.vercel.app" target="_blank" rel="noopener">Live demo</a><a class="btn small" href="https://github.com/YuwanshB005/jansunwAI" target="_blank" rel="noopener">View on GitHub</a></div>
+          </div>
+        </div>
+        <figure class="reel" data-in>
+          <div class="reel-bar"><span class="dots3"><i></i><i></i><i></i></span><span>Jansunwai · demo</span></div>
+          <video src="media/jansunwai.mp4" poster="media/jansunwai.jpg" muted loop playsinline preload="metadata" controls aria-label="Jansunwai demo video"></video>
+        </figure>
       </div>
     </section>
 
     <section class="panel" id="p5" style="--pbg:#E1E6EC" data-name="The student" data-say="Final year. Almost there." data-dest="IIIT Lucknow">
       <div class="grid2">
         <div>
-          <p class="eyebrow">Stop 5 · where the fundamentals came from</p>
+          <p class="eyebrow">Stop 6 · where the fundamentals came from</p>
           <h2 class="t" data-split>The <em class="s">student</em>.</h2>
           <p class="sub" data-in>Final year of a B.Tech in Computer Science and Engineering. Most of what I use at work started in these courses.</p>
         </div>
@@ -403,15 +451,14 @@ h2.t{letter-spacing:-.04em}
 
     <section class="panel" id="p6" style="--pbg:#F2EFE9" data-name="The route" data-say="Every stop so far." data-dest="2023 → 2027">
       <div class="route-wrap">
-        <p class="eyebrow">Stop 6 · the way here</p>
+        <p class="eyebrow">Stop 7 · the way here</p>
         <h2 class="t" data-split>The <em class="s">route</em>.</h2>
         <div class="timeline" id="timeline">
           <div class="tl-item"><div class="when">Aug 2023</div><div class="dot"></div><h4>Started at IIIT Lucknow</h4><p>B.Tech, Computer Science</p></div>
-          <div class="tl-item"><div class="when">May 2024</div><div class="dot"></div><h4>1st of 350 teams</h4><p>HackOFiesta v5, ML track</p></div>
           <div class="tl-item"><div class="when">Dec 2024</div><div class="dot"></div><h4>Built StoreHUB</h4><p>Next.js and Go</p></div>
           <div class="tl-item"><div class="when">Mar 2025</div><div class="dot"></div><h4>Won Code N Complete</h4><p>Techkriti, IIT Kanpur</p></div>
           <div class="tl-item"><div class="when">May 2026</div><div class="dot"></div><h4>Joined Uber</h4><p>SWE intern</p></div>
-          <div class="tl-item"><div class="when">Summer 2026</div><div class="dot"></div><h4>Fleet Hub goes live</h4><p>supplier.uber.com now redirects</p></div>
+          <div class="tl-item"><div class="when">Summer 2026</div><div class="dot"></div><h4>Fleet Hub goes live</h4><p>supplier.uber.com now redirects to fleethub.uber.com</p></div>
           <div class="tl-item next"><div class="when">Jun 2027</div><div class="dot"></div><h4>Graduating</h4><p>Next stop: your team?</p></div>
         </div>
       </div>
@@ -419,18 +466,18 @@ h2.t{letter-spacing:-.04em}
 
     <section class="panel dark" id="p7" style="--pbg:#16181D" data-name="Let's talk" data-say="So… am I hired?" data-dest="Hire me">
       <div class="talk">
-        <p class="eyebrow">Stop 7 · last stop</p>
+        <p class="eyebrow">Stop 8 · last stop</p>
         <h2 class="t" data-split>Let's <em class="s">talk</em>.</h2>
         <p class="sub" data-in>Hiring for 2027, or building something that has to work the first time? Email is fastest.</p>
         <button class="email" id="copyEmail" data-cursor="copy" aria-label="Copy bansalyuwansh@gmail.com">bansalyuwansh<wbr>@gmail.com</button>
         <div data-in style="font-size:14px;opacity:.7">Click the address to copy it.</div>
         <div class="ctas" data-in>
-          <a class="btn lime mag" href="mailto:bansalyuwansh@gmail.com">Write an email</a>
+          <a class="btn lime mag" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bansalyuwansh@gmail.com" target="_blank" rel="noopener" data-mail>Write an email</a>
           <a class="btn mag" href="https://www.linkedin.com/in/yuwansh-bansal" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn mag" href="https://github.com/YuwanshB005" target="_blank" rel="noopener">GitHub</a>
           <button class="btn mag" data-open="tldr">Quick summary</button>
         </div>
-        <p class="fine">Yuwansh Bansal, 2026. Built by hand. Try the Konami code.</p>
+        <p class="fine">Yuwansh Bansal, 2026.</p>
       </div>
       <span class="sticker last" data-pop>Last stop? Not the end.</span>
     </section>
@@ -467,11 +514,11 @@ h2.t{letter-spacing:-.04em}
       <dt>Contests</dt>
       <dd>Codeforces Expert (1627), CodeChef 4★ (1904), Meta Hacker Cup rank 859, 1200+ problems solved. First of 350 teams at HackOFiesta v5; winner of Code N Complete at Techkriti, IIT Kanpur.</dd>
       <dt>Projects</dt>
-      <dd>StoreHUB, a Next.js and Go platform for sharing reusable frontend components.</dd>
+      <dd>StoreHUBX: publish UI components from GitHub with a live preview of every version (Go, Next.js, Redis, Docker). Jansunwai: an AI grievance portal that files complaints with the right department and cites official rules (React, Express, Gemini, MongoDB Atlas).</dd>
       <dt>Stack</dt>
       <dd>C++, Go, TypeScript, Python, SQL. React, Next.js, Node. MongoDB, PostgreSQL. Docker, Kubernetes.</dd>
     </dl>
-    <div class="ctas"><a class="btn lime small" href="mailto:bansalyuwansh@gmail.com">Email me</a><a class="btn small" href="https://www.linkedin.com/in/yuwansh-bansal" target="_blank" rel="noopener">LinkedIn</a></div>
+    <div class="ctas"><a class="btn lime small" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bansalyuwansh@gmail.com" target="_blank" rel="noopener" data-mail>Email me</a><a class="btn small" href="https://www.linkedin.com/in/yuwansh-bansal" target="_blank" rel="noopener">LinkedIn</a></div>
   </div>
 </dialog>
 
@@ -503,19 +550,11 @@ h2.t{letter-spacing:-.04em}
   panels.forEach((p, i) => { const b = document.createElement('button'); b.setAttribute('aria-label', `Stop ${i + 1}: ${p.dataset.name}`); b.addEventListener('click', () => goStop(i)); nav.append(b); });
   const dots = $$('button', nav);
 
-  /* skills cloud */
-  const SKILLS = [['C++', 1], ['Python', 1], ['Go', 1], ['TypeScript', 1], ['JavaScript', 1], ['SQL', 1], ['C', 1], ['React', 2], ['Next.js', 2], ['Node.js', 2], ['Express', 2], ['MongoDB', 2], ['PostgreSQL', 2], ['TensorFlow', 3], ['scikit-learn', 3], ['Pandas', 3], ['FastAPI', 3], ['Docker', 4], ['Kubernetes', 4], ['Playwright', 4], ['GitHub Actions', 4]];
-  const cloud = $('#cloud');
-  const skills = SKILLS.map(([n, g]) => { const s = document.createElement('span'); s.className = `skill g${g}`; s.textContent = n; s.dataset.cursor = 'drag'; cloud.append(s); return s; });
-  function placeSkills() {
-    if (!H) return;
-    const W = cloud.clientWidth, Hh = cloud.clientHeight || 360;
-    // loose rows, centered, with jitter
-    const rows = []; let row = [], w = 0;
-    skills.forEach(s => { const sw = s.offsetWidth + 12; if (w + sw > W && row.length) { rows.push([row, w]); row = []; w = 0; } row.push(s); w += sw; });
-    if (row.length) rows.push([row, w]);
-    const lh = 54, top = Math.max(0, (Hh - rows.length * lh) / 2);
-    rows.forEach(([r, rw], ri) => { let x = (W - rw) / 2; r.forEach(s => { s.style.left = (x + G.utils.random(-6, 6)) + 'px'; s.style.top = (top + ri * lh + G.utils.random(-6, 6)) + 'px'; s.style.rotate = G.utils.random(-8, 8) + 'deg'; x += s.offsetWidth + 12; }); });
+  /* project videos: play while on screen */
+  const vids = $$('.reel video');
+  if ('IntersectionObserver' in window) {
+    const vio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !RM) { const pr = e.target.play(); if (pr) pr.catch(() => {}); } else e.target.pause(); }), { threshold: .6 });
+    vids.forEach(v => vio.observe(v));
   }
 
   /* split headings: words stay whole, letters animate */
@@ -636,8 +675,7 @@ h2.t{letter-spacing:-.04em}
     G.from('#figs > div', { scale: .6, opacity: 0, duration: .6, stagger: .07, ease: 'back.out(2)', scrollTrigger: trig('#figs', 'left 70%') });
     $$('[data-count]').forEach(el => { const o = { v: 0 }, to = +el.dataset.count, dec = +(el.dataset.dec || 0); G.to(o, { v: to, duration: 1.4, ease: 'power3.out', scrollTrigger: trig(el, 'left 80%'), onUpdate: () => el.textContent = o.v.toFixed(dec) }); });
     G.from('#wins .win', { scale: 1.7, rotation: () => G.utils.random(-30, 30), opacity: 0, duration: .55, stagger: .08, ease: 'back.out(2.2)', scrollTrigger: trig('#wins', 'left 70%') });
-    G.from(skills, { x: -360, y: 220, scale: 0, rotation: () => G.utils.random(-90, 90), duration: 1, stagger: .035, ease: 'back.out(1.6)', scrollTrigger: trig('#cloud', 'left 75%') });
-    skills.forEach((s, i) => G.to(s, { y: i % 2 ? -8 : 8, duration: 2.2 + (i % 5) * .3, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: i * .1 }));
+    $$('.reel').forEach(r => G.from(r, { y: 60, rotation: 3, opacity: 0, duration: .9, ease: 'expo.out', scrollTrigger: trig(r, 'left 70%') }));
     G.from('.courses span', { y: 20, opacity: 0, scale: .8, duration: .5, stagger: .06, ease: 'back.out(2.2)', scrollTrigger: trig('#uni', 'left 65%') });
     const tline = G.timeline({ scrollTrigger: trig('#timeline', 'left 60%', 'top 80%') });
     tline.fromTo('#timeline', { '--draw': 0 }, { '--draw': 1, duration: 1.4, ease: 'power2.inOut' })
@@ -678,7 +716,6 @@ h2.t{letter-spacing:-.04em}
   if (DR && FINE && G) {
     let peeled = 0;
     DR.create('#wins .win', { type: 'x,y', zIndexBoost: true, onPress() { G.to(this.target, { scale: 1.08, duration: .2 }); }, onRelease() { G.to(this.target, { scale: 1, duration: .5, ease: 'elastic.out(1,.4)' }); if (++peeled === 3) toast('Okay, you really like stickers.'); } });
-    if (H) DR.create(skills, { type: 'x,y', bounds: '#p4', zIndexBoost: true, onPress() { G.killTweensOf(this.target, 'y'); G.to(this.target, { scale: 1.12, duration: .2 }); }, onRelease() { G.to(this.target, { scale: 1, duration: .6, ease: 'elastic.out(1,.35)' }); } });
     DR.create('.hello-r .sticker', { type: 'x,y', zIndexBoost: true });
   } else $('#dragHint').textContent = '';
 
@@ -694,6 +731,7 @@ h2.t{letter-spacing:-.04em}
 
   /* email, dialogs, konami */
   $('#copyEmail').addEventListener('click', async () => { try { await navigator.clipboard.writeText(EMAIL); toast('Copied. Talk soon.'); burst(.4, .6, 120); } catch { toast('Copy failed. Select the address instead.'); } });
+  $$('[data-mail]').forEach(a => a.addEventListener('click', () => { if (navigator.clipboard) navigator.clipboard.writeText(EMAIL).then(() => toast('Opening Gmail. Address copied too: ' + EMAIL), () => {}); }));
   $$('[data-open]').forEach(b => b.addEventListener('click', () => document.getElementById(b.dataset.open).showModal()));
   $$('dialog').forEach(d => { d.addEventListener('click', e => { if (e.target === d) d.close(); }); $$('[data-close]', d).forEach(b => b.addEventListener('click', () => d.close())); });
   const KON = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a']; let kp = 0;
@@ -701,9 +739,9 @@ h2.t{letter-spacing:-.04em}
 
   /* boot */
   const ready = document.fonts ? document.fonts.ready : Promise.resolve();
-  ready.then(() => { placeSkills(); if (H) { ST.refresh(); onMove(0); setStop(0); } });
+  ready.then(() => { if (H) { ST.refresh(); onMove(0); setStop(0); } });
   let lastWide = wideEnough(), rz;
-  addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (anim && wideEnough() !== lastWide) location.reload(); placeSkills(); if (H) ST.refresh(); }, 200); });
+  addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (anim && wideEnough() !== lastWide) location.reload(); if (H) ST.refresh(); }, 200); });
 })();
 </script>
 </body>

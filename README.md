@@ -2,15 +2,16 @@
 
 **Live:** https://yuwansh-bansal-portfolio.vercel.app
 
-My personal site, built as a short car ride. Scroll (or use ← →) and the car drives through seven stops:
+My personal site, built as a short car ride. Scroll (or use ← →) and the car drives through eight stops:
 
 1. **Hello**: who I am
 2. **The engineer**: my Uber internship and the Supplier Portal → Fleet Hub migration
 3. **The competitor**: Codeforces, CodeChef, hackathons
-4. **The builder**: StoreHUB and my stack
-5. **The student**: IIIT Lucknow, B.Tech CSE
-6. **The route**: timeline, 2023 → 2027
-7. **Let's talk**: contact
+4. **The builder**: [StoreHUBX](https://github.com/YuwanshB005/StoreHUBX), with a demo video
+5. **Still building**: [Jansunwai](https://github.com/YuwanshB005/jansunwAI), with a demo video
+6. **The student**: IIIT Lucknow, B.Tech CSE
+7. **The route**: timeline, 2023 → 2027
+8. **Let's talk**: contact
 
 On phones and short screens the ride turns into a normal vertical page.
 
